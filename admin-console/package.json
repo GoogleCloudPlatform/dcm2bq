@@ -27,7 +27,7 @@
     "@google-cloud/storage": "^8.0.0",
     "archiver": "^8.0.0",
     "express": "^5.1.0",
-    "ws": "^8.18.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@playwright/test": "^1.40.0",
